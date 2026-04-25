@@ -1,0 +1,29 @@
+Step 1: https://console.cloud.google.com/ and sign up
+Step 2: create new project
+
+Step3: click on navigation menu -> cloud overview -> dashboard
+
+Step 4: search Admin API in the search box and click on App engine adminAPI
+
+Step 5: Enable it
+
+Step 6: Activate the cloud shell (option is available at the top navigation bar)
+
+Step 7: open the github repository and copy http link of repository
+
+Step 8: in shell write the command git clone <your copied link of repository> and press
+enter
+ex: git clone https://github.com/rushu123/spos.git
+
+Step 9: after repository is cloned type command LS to view all repositories
+
+Step 10: select the repository cd <your repository name>
+
+Step 11: Then run the program you want
+
+Step 12: To run java program
+Command: javac <programname.java> Ex: javac firstfit.java
+java firstfit
+
+Step 13: To run Python program (use python command)
+Command: python <programname.py>
