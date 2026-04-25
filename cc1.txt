@@ -1,0 +1,55 @@
+☁️ PART 1: Launch Windows EC2
+1️⃣ Login to AWS
+Open AWS Console
+Go to EC2
+2️⃣ Launch Instance
+Click Launch Instance
+3️⃣ Choose OS
+Select:
+Microsoft Windows Server (e.g., 2019/2022)
+4️⃣ Choose Instance Type
+Select:
+t2.micro (free tier if available)
+5️⃣ Create Key Pair 🔑
+Click Create new key pair
+Name it (e.g., mykey)
+Select:
+.pem
+Download it
+
+⚠️ This key is needed to decrypt password later
+
+6️⃣ Configure Network
+
+Allow:
+
+RDP (port 3389) → Anywhere (0.0.0.0/0) for testing
+7️⃣ Launch Instance
+Click Launch
+Wait until status = Running
+💻 PART 2: Connect using RDP
+8️⃣ Select Instance
+Go to Instances
+Click your instance
+9️⃣ Click “Connect”
+Click Connect button (top right)
+🔟 Go to RDP Tab
+Select RDP Client
+1️⃣1️⃣ Download RDP File
+Click:
+Download Remote Desktop File (.rdp)
+1️⃣2️⃣ Get Password
+Click Get Password
+Upload your .pem key
+Click Decrypt Password
+
+👉 You’ll get:
+
+Username: Administrator
+Password: (generated)
+1️⃣3️⃣ Open RDP File
+Double-click .rdp file
+1️⃣4️⃣ Login
+Enter:
+Username: Administrator
+Password: (decrypted password)
