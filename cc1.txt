@@ -9,7 +9,7 @@ Select:
 Microsoft Windows Server (e.g., 2019/2022)
 4️⃣ Choose Instance Type
 Select:
-t2.micro (free tier if available)
+t3.micro (free tier if available)
 5️⃣ Create Key Pair 🔑
 Click Create new key pair
 Name it (e.g., mykey)
