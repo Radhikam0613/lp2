@@ -1,0 +1,72 @@
+Create Object → Add Fields → Create Tabs → Create App → Add Tabs → Launch
+
+
+PART 1: Create Custom Objects
+Login to Salesforce → go to Setup (⚙️ icon)
+Go to:
+Object Manager → Create → Custom Object
+Create first object:
+Label: Stud
+Plural: Studs
+Click Save & New
+Create second object:
+Label: Read_Books
+Click Save
+
+👉 Objects will appear as:
+
+Stud__c  
+Read_Books__c
+
+(__c = custom object, not some secret code)
+
+🟢 PART 2: Create Fields (Columns)
+Open Object Manager → Stud
+Click:
+Fields & Relationships → New
+Select:
+Text → Next
+Enter:
+Field Name: Class
+Click Next → Next → Save
+Add another field (example):
+Type: Text
+Name: (anything you want)
+Save
+Repeat same steps for:
+Read_Books object
+🟢 PART 3: Create Tabs
+Go to:
+Setup → Search "Tabs"
+Click:
+Object Manager Tabs → New
+Create tab for:
+Stud
+Choose tab style → Next → Save
+Repeat for:
+Read_Books
+🟢 PART 4: Create Lightning App
+Go to:
+Setup → App Manager
+Click:
+New Lightning App
+Enter:
+App Name (e.g., LMS)
+Click:
+Next → Next → Next
+
+(Yes, Salesforce loves “Next” more than logic)
+
+Add Tabs:
+Stud
+Read_Books
+Assign Profile:
+System Administrator
+Click:
+Save & Finish
+🟢 PART 5: View Application
+Click:
+App Launcher (grid icon)
+Search your app:
+LMS
+Open it

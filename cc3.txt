@@ -1,0 +1,46 @@
+Step 1: Create Salesforce Developer Account
+
+1. Visit: https://developer.salesforce.com/
+2. Click Sign Up
+3. Register using email
+4. Login to Salesforce Developer Org
+A Developer Org is a free cloud environment for development and testing.
+Step 2: Open Salesforce Setup
+1. Login to Salesforce
+2. Click Gear icon → Setup
+Setup is the administration panel where configuration and development tasks are performed.
+Step 3: Create a Custom Object
+1. In Setup → Object Manager
+2. Click Create → Custom Object
+3. Enter:
+o Object Name
+o Label
+4. Click Save
+A custom object represents a database table in Salesforce.
+Step 4: Create Custom Fields
+1. Open created object
+2. Click Fields &amp; Relationships → New
+3. Choose data type (Text, Number, Date)
+4. Save
+Fields represent columns in the database table.
+Step 5: Write Apex Class
+1. Setup → Apex Classes
+2. Click New
+3. Write Apex code
+
+Example:
+
+public class StudentApp {
+public static void display(){
+System.debug(&#39;Salesforce Apex Program&#39;);
+}
+}
+
+Apex classes contain business logic.
+
+Step 6: Execute Apex Code
+1. Setup → Developer Console
+2. Open Execute Anonymous Window
+3. Call method:
+StudentApp.display();
+This executes Apex code on Salesforce server.
