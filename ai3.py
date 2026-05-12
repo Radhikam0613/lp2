@@ -1,5 +1,5 @@
 import heapq
-graph = {
+graph = { # adjacency list
     'A': [('B', 2), ('C', 3)],
     'B': [('A', 2), ('C', 1), ('D', 1), ('E', 4)],
     'C': [('A', 3), ('B', 1), ('F', 5)],
@@ -8,21 +8,21 @@ graph = {
     'F': [('C', 5), ('E', 2)]
 }
 
-def prim(graph, start):
+def prim(graph, start): # tc O(E log V)
     visited, mst, cost = set(), [], 0
-    pq = [(0, start, None)]
+    pq = [(0, start, None)] # (weight, node, parent) weight stored first for min heap working
     while pq:
-        w, node, parent = heapq.heappop(pq)
-        if node in visited:
+        w, node, parent = heapq.heappop(pq) # Removes smallest weight edge from heap
+        if node in visited: # to prevent duplicates
             continue
-        visited.add(node)
-        cost += w
-        if parent:
-            mst.append((parent, node, w))
+        visited.add(node) # mark the node as visited
+        cost += w # add weight to cost
+        if parent: # to skip first node with no parent
+            mst.append((parent, node, w)) # parent store first for parent - child reln display
 
-        for n, wt in graph[node]:
-            if n not in visited:
-                heapq.heappush(pq, (wt, n, node))
+        for neigh, wt in graph[node]:
+            if neigh  not in visited:
+                heapq.heappush(pq, (wt, neigh, node)) 
 
     return mst, cost
 

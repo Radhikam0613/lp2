@@ -21,24 +21,3 @@ def chatbot():
         else:
             print("Chatbot: I'm sorry, I didn't understand that. Can you rephrase?")
 chatbot()
-
-# import streamlit as st
-
-# st.title("Simple Chatbot")
-
-# user_input = st.text_input("You:")
-
-# if st.button("Send"):
-#     if user_input:
-#         text = user_input.lower()
-
-#         if "hello" in text:
-#             response = "Hi there!"
-#         elif "how are you" in text:
-#             response = "I'm just code, but functioning perfectly."
-#         elif "bye" in text:
-#             response = "Goodbye!"
-#         else:
-#             response = "I didn't understand that."
-
-#         st.write("Chatbot:", response)

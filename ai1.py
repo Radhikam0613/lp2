@@ -1,4 +1,4 @@
-from collections import deque
+from collections import deque # for bfs
 graph = {
     'A': ['B', 'C'],
     'B': ['A', 'D', 'E'],
@@ -12,20 +12,20 @@ def dfs(graph, start):
     visited = set()    
     def traverse(node):
         visited.add(node)
-        print(node, end=" ")
+        print(node, end = " ")
         for neighbor in graph[node]:
             if neighbor not in visited:
                 traverse(neighbor)
     traverse(start)
 
 def bfs(graph, start):
-    visited = set([start])
-    queue = deque([start])
+    visited = set([start]) # mark start visited
+    queue = deque([start]) # initialize queue with start
     def traverse():
-        if not queue:
+        if not queue: # base case for when queue is empty
             return
-        node = queue.popleft()
-        print(node, end=" ")
+        node = queue.popleft() # fifo implementation (to remove front ele)
+        print(node, end = " ")
         for neighbor in graph[node]:
             if neighbor not in visited:
                 visited.add(neighbor)
